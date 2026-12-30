@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Команда — С Новым 2027 Годом!</title>
+  <link rel="stylesheet" href="style.css?v=1.0.51" />
+</head>
+<body>
+  <audio id="bgMusic" preload="auto"></audio>
+
+  <div id="preloader">
+    <div class="pl-badge">Команда // Периодическая таблица хороших людей</div>
+    <div class="pl-version" id="plVersion">v…</div>
+    <div class="pl-ring">
+      <svg viewBox="0 0 88 88">
+        <circle class="track" cx="44" cy="44" r="40"></circle>
+        <circle class="progress" id="plCircle" cx="44" cy="44" r="40"></circle>
+      </svg>
+      <div class="pl-pct" id="plPct">0%</div>
+    </div>
+    <div class="pl-bar-wrap"><div class="pl-bar" id="plBar"></div></div>
+    <div class="pl-status pl-pulse" id="plStatus">Инициализация…</div>
+  </div>
+
+  <div id="intro-overlay" style="visibility:hidden;opacity:0;">
+    <div class="badge">Команда // Периодическая таблица хороших людей</div>
+    <h1>С Новым 2027 Годом!</h1>
+    <button class="start-btn" id="startBtn">ЗАПУСТИТЬ</button>
+  </div>
+
+  <div id="container"></div>
+
+  <div id="next-container">
+    <button id="nextBtn">
+      <div id="next-progress"></div>
+      <span id="next-label">Next</span>
+    </button>
+    <button id="toTableBtn">К таблице</button>
+  </div>
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/",
+        "tween": "https://unpkg.com/@tweenjs/tween.js@23.1.1/dist/tween.esm.js"
+      }
+    }
+  </script>
+  <script type="module" src="js/main.js?v=1.0.51"></script>
+</body>
+</html>
